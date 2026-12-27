@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+.next/
+.astro/
+.vercel/
+.netlify/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs and caches
+*.log
+.cache/
+coverage/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
