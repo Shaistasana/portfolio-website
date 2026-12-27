@@ -11,7 +11,7 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 | `index.html` | The main page and its text |
 | `brand.html` | Brand colours, lettering and downloads |
 | `style.css` | How it looks. The colours are at the top |
-| `site.js` | The cartoon bubble, the voice demo and the contact message |
-| `assets/` | Photo, cartoon, video covers and fonts |
+| `site.js` | The photo and cartoon switch, the voice demo, the street and the contact message |
+| `assets/` | Photo, cartoon, street drawing, video covers and fonts |
 
 To see it on your computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
